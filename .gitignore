@@ -1,4 +1,5 @@
 *.gradle
+!settings.gradle
 .gradle/
 build/
 app/build/
