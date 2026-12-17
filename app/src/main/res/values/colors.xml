@@ -1,0 +1,7 @@
+<resources>
+    <color name="widget_bg">#181A20</color>
+    <color name="slot_bg">#232730</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_hint">#D0D6E0</color>
+    <color name="text_subtitle">#B8C0CC</color>
+</resources>
